@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JIN Soccer Schoolの公式サイトです。理念、活動内容、スタッフ、練習場所、入会までの流れ、お問い合わせをご案内します。" />
+  <title>JIN Soccer School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="JIN Soccer School トップへ移動">
+        <span class="brand-mark">JIN</span>
+        <span class="brand-text">
+          <strong>JIN Soccer School</strong>
+          <small>Football / Growth / Community</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="グローバルナビゲーション">
+        <a href="#concept">理念</a>
+        <a href="#staff">スタッフ</a>
+        <a href="#activity">活動内容</a>
+        <a href="#place">練習場所</a>
+        <a href="#flow">入会までの流れ</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__panel">
+      <div class="mobile-menu__header">
+        <p>MENU</p>
+        <button class="menu-close" id="menuClose" aria-label="メニューを閉じる">×</button>
+      </div>
+      <nav class="mobile-nav" aria-label="モバイルナビゲーション">
+        <a href="#top">ページトップ</a>
+        <a href="#concept">理念・活動方針</a>
+        <a href="#staff">スタッフ紹介</a>
+        <a href="#activity">活動内容</a>
+        <a href="#place">練習場所</a>
+        <a href="#flow">入会までの流れ</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+      <div class="mobile-menu__contact">
+        <p class="eyebrow">CONTACT</p>
+        <a href="tel:09000000000">090-0000-0000</a>
+        <a href="https://lin.ee/" target="_blank" rel="noopener noreferrer">LINEで問い合わせ</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-slider" aria-hidden="true">
+        <div class="hero-slide is-active" data-slide style="background-image: linear-gradient(rgba(122,0,38,.36), rgba(30,15,20,.38)), url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1400&q=80');"></div>
+        <div class="hero-slide" data-slide style="background-image: linear-gradient(rgba(122,0,38,.34), rgba(30,15,20,.4)), url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1400&q=80');"></div>
+        <div class="hero-slide" data-slide style="background-image: linear-gradient(rgba(122,0,38,.34), rgba(30,15,20,.4)), url('https://images.unsplash.com/photo-1518091043644-c1d4457512c6?auto=format&fit=crop&w=1400&q=80');"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">JIN SOCCER SCHOOL</p>
+          <h1>
+            ブリリアントな選手を育てる。<br />
+            ブリリアントな環境をつくる。<br />
+            ブリリアントなコーチで支える。
+          </h1>
+          <p class="hero-lead">
+            サッカーの技術向上だけでなく、考える力・挑戦する姿勢・人としての成長まで。
+            子どもたち一人ひとりに本気で向き合うサッカースクールです。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">無料体験を申し込む</a>
+            <a class="button button-secondary" href="#concept">スクールの想いを見る</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <p class="eyebrow">POINTS</p>
+          <ul>
+            <li>少人数で丁寧に指導</li>
+            <li>年齢や目的に合わせたクラス設計</li>
+            <li>スマホでも見やすい導線設計</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero-dots" id="heroDots" aria-label="ヒーロースライド切り替え"></div>
+    </section>
+
+    <section class="section section-intro">
+      <div class="container intro-grid">
+        <article class="intro-card">
+          <p class="eyebrow">PHILOSOPHY</p>
+          <h2>理念・活動方針</h2>
+          <p>
+            JIN Soccer Schoolは、子どもたちの可能性を広げることを大切にしています。
+            ただ上手くなるためだけではなく、自分で考え、仲間と協力し、挑戦を楽しめる選手を育てます。
+          </p>
+        </article>
+        <article class="intro-card intro-card--accent">
+          <p class="eyebrow">VALUE</p>
+          <h2>愛情 × 基準 × 継続</h2>
+          <p>
+            本気で向き合う姿勢、妥協しない指導基準、日々の積み重ね。
+            その3つを軸に、選手にも保護者にも信頼される環境を目指します。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="concept">
+      <div class="container split-section">
+        <div class="section-heading">
+          <p class="section-number">01</p>
+          <h2>理念・活動方針</h2>
+        </div>
+        <div class="section-body">
+          <div class="panel panel-large">
+            <p>
+              サッカーを通じて、技術・判断・姿勢・習慣のすべてを育てる。
+              JIN Soccer Schoolは、目先の勝敗だけではなく、長く競技を続けていく土台づくりを重視します。
+            </p>
+            <p>
+              練習では「見る」「考える」「選ぶ」「実行する」を大切にし、
+              一人ひとりが自分のプレーに責任を持てるように導きます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="staff">
+      <div class="container split-section">
+        <div class="section-heading">
+          <p class="section-number">02</p>
+          <h2>スタッフ紹介</h2>
+        </div>
+        <div class="section-body">
+          <div class="staff-card">
+            <div class="staff-visual">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80" alt="コーチのイメージ写真" />
+            </div>
+            <div class="staff-content">
+              <p class="staff-role">HEAD COACH</p>
+              <h3>田中 仁 コーチ</h3>
+              <p class="staff-message">
+                選手が「できた」を増やし、自信を持ってプレーできるように。
+                安心して挑戦できる雰囲気づくりと、基礎を疎かにしない指導を徹底しています。
+              </p>
+              <ul class="career-list">
+                <li><strong>選手歴</strong><span>○○Jr. - FC東京 U-15 - 青森山田高校 - 関東学院大学</span></li>
+                <li><strong>指導歴</strong><span>JINSoccerschool</span></li>
+                <li><strong>資格</strong><span>JFA公認Cライセンス / キッズリーダー</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="activity">
+      <div class="container split-section">
+        <div class="section-heading">
+          <p class="section-number">03</p>
+          <h2>活動内容</h2>
+        </div>
+        <div class="section-body">
+          <div class="schedule-card">
+            <div class="week-grid" aria-label="週間スケジュール">
+              <div>日</div><div>月</div><div>火</div><div>水</div><div>木</div><div>金</div><div>土</div>
+              <div>休校</div><div>基礎</div><div>強化</div><div>ゲーム</div><div>休校</div><div>対人</div><div>試合</div>
+            </div>
+
+            <dl class="program-list">
+              <div>
+                <dt>月曜</dt>
+                <dd>基礎技術 / ボールタッチ / 姿勢づくり</dd>
+              </div>
+              <div>
+                <dt>火曜</dt>
+                <dd>対人 / 1対1 / 判断スピード強化</dd>
+              </div>
+              <div>
+                <dt>水曜</dt>
+                <dd>ゲーム形式 / ポジショニング / コミュニケーション</dd>
+              </div>
+              <div>
+                <dt>木曜</dt>
+                <dd>オフまたは自主練サポート</dd>
+              </div>
+              <div>
+                <dt>金曜</dt>
+                <dd>実戦トレーニング / 仕上げ / 試合準備</dd>
+              </div>
+              <div>
+                <dt>土曜</dt>
+                <dd>練習試合・イベント・学年別クラス</dd>
+              </div>
+              <div>
+                <dt>日曜</dt>
+                <dd>大会参加・休養日・特別クラスなど</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="place">
+      <div class="container split-section">
+        <div class="section-heading">
+          <p class="section-number">04</p>
+          <h2>練習場所</h2>
+        </div>
+        <div class="section-body">
+          <div class="place-grid">
+            <div class="map-wrap">
+              <iframe
+                title="練習場所マップ"
+                src="https://www.google.com/maps?q=東京都渋谷区代々木神園町2-1&z=15&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <div class="place-info">
+              <h3>メイン会場</h3>
+              <p>代々木公園 周辺グラウンド</p>
+              <ul>
+                <li>住所：東京都渋谷区周辺</li>
+                <li>最寄り：代々木公園駅 / 原宿駅</li>
+                <li>雨天時：近隣施設へ変更する場合あり</li>
+              </ul>
+              <p class="note">※ 実際の会場住所とGoogleマップURLに差し替えて利用してください。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="flow">
+      <div class="container split-section">
+        <div class="section-heading">
+          <p class="section-number">05</p>
+          <h2>入会までの流れ</h2>
+        </div>
+        <div class="section-body">
+          <div class="flow-list">
+            <article class="flow-item">
+              <span>Step 1</span>
+              <h3>お問い合わせ</h3>
+              <p>LINEまたはお問い合わせフォームから、ご希望の学年や参加希望日をご連絡ください。</p>
+            </article>
+            <article class="flow-item">
+              <span>Step 2</span>
+              <h3>体験参加</h3>
+              <p>実際のクラスに参加して、雰囲気や指導内容を体感していただきます。</p>
+            </article>
+            <article class="flow-item">
+              <span>Step 3</span>
+              <h3>ご案内・ご説明</h3>
+              <p>クラス、料金、持ち物、注意事項などを丁寧にご案内します。</p>
+            </article>
+            <article class="flow-item">
+              <span>Step 4</span>
+              <h3>入会手続き</h3>
+              <p>必要事項をご確認のうえ、お申し込み後にスクール参加スタートです。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container split-section">
+        <div class="section-heading">
+          <p class="section-number">06</p>
+          <h2>お問い合わせ</h2>
+        </div>
+        <div class="section-body">
+          <div class="contact-card">
+            <div>
+              <p class="eyebrow">CONTACT INFO</p>
+              <h3>お気軽にお問い合わせください</h3>
+              <p>無料体験、クラス詳細、対象学年、開催場所などのご質問に対応しています。</p>
+            </div>
+            <div class="contact-list">
+              <a href="tel:09000000000">090-0000-0000</a>
+              <p>受付可能時間：平日 16:00 - 20:00 / 土日 10:00 - 18:00</p>
+              <a href="mailto:info@example.com">info@example.com</a>
+              <!--<div class="sns-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://lin.ee/" target="_blank" rel="noopener noreferrer">LINE</a>
+              </div>!-->
+              <div class="sns-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://lin.ee/" target="_blank" rel="noopener noreferrer" aria-label="LINE">
+                  <i class="fa-brands fa-line"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">JIN Soccer School</p>
+        <p>子どもたちの成長に、本気で向き合うサッカースクール。</p>
+      </div>
+      <small>© 2026 JIN Soccer School</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
